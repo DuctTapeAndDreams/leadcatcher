@@ -1,10 +1,10 @@
 {
   "app.zip": {
-    "size": 17191852,
-    "sha256": "8694d484279c5ceb3c4b68a95314077af2812030d6e6012d22da0a9c1d5c7b85"
+    "size": 17218446,
+    "sha256": "94ef86fd53f35cc5c01dad7c21ba044f48d0279b2d1c1dcb8db1ce1a83993ac1"
   },
-  "install.html": {
-    "size": 6339,
-    "sha256": "79fe9067cd11b5b1d730b3ddd0ad4e3b010668083084f96b3615e8cf673f48b2"
+  "index.html": {
+    "size": 849,
+    "sha256": "3b6e94fd63678092615c2813f640272f09fe44fd28d8aa89d638f601e86435c3"
   }
 }
